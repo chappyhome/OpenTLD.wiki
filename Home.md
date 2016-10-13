@@ -11,7 +11,7 @@ PatchGenerator
 
    解决：
 
-    #include <opencv2/legacy/legacy.hpp>
+    include <opencv2/legacy/legacy.hpp>
 
 2. error: extra qualification ‘TLD::’ on member ‘processFrame’
 
